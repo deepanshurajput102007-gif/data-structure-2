@@ -1,0 +1,11 @@
+| Dataset       | Insertion (ms) | Merge (ms) | Quick (ms) |
+| ------------- | -------------- | ---------- | ---------- |
+| random_1000   | XX             | XX         | XX         |
+| random_5000   | XX             | XX         | XX         |
+| random_10000  | XX             | XX         | XX         |
+| sorted_1000   | XX             | XX         | XX         |
+| sorted_5000   | XX             | XX         | XX         |
+| sorted_10000  | XX             | XX         | XX         |
+| reverse_1000  | XX             | XX         | XX         |
+| reverse_5000  | XX             | XX         | XX         |
+| reverse_10000 | XX             | XX         | XX         |
